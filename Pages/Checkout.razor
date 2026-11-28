@@ -16,7 +16,7 @@
                     <strong>
                         @(pizza.Size)"
                         @pizza.Special.Name
-                        (BRL@pizza.GetFormattedTotalPrice())
+                        (R$@pizza.GetFormattedTotalPrice())
                     </strong>
                 </p>
             }
@@ -24,7 +24,7 @@
             <p>
                 <strong>
                     Total price:
-                    BRL@Order.GetFormattedTotalPrice()
+                    R$@Order.GetFormattedTotalPrice()
                 </strong>
             </p>
         </div>
